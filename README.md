@@ -6,7 +6,7 @@
 TowerAscension
 </h1>
 
-Tower Ascension is a mod adds that a new feature: Tower Ascending.
+Tower Ascension is a mod that adds a new feature: Tower Ascending.
 
 Tower Ascending sells all towers of that type and buffs them. You can only ascend after reaching the popping/cash requirement
 
